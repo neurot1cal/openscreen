@@ -120,5 +120,10 @@
 	"main": "dist-electron/main.js",
 	"lint-staged": {
 		"*.{ts,tsx,js,jsx,mts,cts,json}": "biome check --no-errors-on-unmatched"
+	},
+	"overrides": {
+		"cross-spawn": "7.1.1",
+		"ws": "8.23.0",
+		"tar": "8.0.2"
 	}
 }
